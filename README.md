@@ -6,12 +6,6 @@
 ## 📌 Project Overview
 This repository contains a comparative implementation of two prominent generative AI architectures: **Deep Convolutional Generative Adversarial Networks (DCGAN)** and **Variational Autoencoders (VAE)**. The models are implemented in PyTorch and trained to generate images, specifically focusing on the Cats and Dogs subset of the CIFAR-10 dataset.
 
-### Suggested GitHub Repository Titles
-If you are pushing this to GitHub, here are a few optimized repository titles you can use:
-- `DCGAN-vs-VAE-Image-Synthesis`
-- `Generative-Models-DCGAN-VAE`
-- `DCGAN-VAE-CIFAR10-Comparison`
-
 ## ✨ Features
 - **DCGAN Implementation**: Includes a Deep Convolutional Generator and a Siamese Discriminator.
 - **Feature Matching**: Uses feature extraction techniques in the Discriminator for more stable Generator training.
